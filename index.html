@@ -169,6 +169,7 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
 .fm .btn{margin-top:24px;max-width:none}
 .fm .btn[disabled]{opacity:.6}
 .fm .aft{margin-top:12px;text-align:center;font-size:14px;color:var(--brown);font-weight:500}
+.fm .aft.use{margin-top:6px;font-size:13px;font-weight:400}
 .fm .pp{margin-top:8px;text-align:center;font-size:12px}
 .fm .pp a{color:var(--brown);text-decoration:underline}
 .fm .err{display:none;margin-top:16px;padding:10px 14px;border-radius:10px;background:#fdecea;color:#a12a1b;font-size:14px}
@@ -319,8 +320,17 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
           <label class="ck"><input type="checkbox" name="interest" value="2027年の自分の挑戦を考えたい"><span>2027年の自分の挑戦を考えたい</span></label>
         </div>
         <div class="fld">
-          <label for="f_note"><span class="bd opt">任意</span><span class="nw">ほかにも、</span><span class="nw">今回の忘年会で</span><span class="nw">話したいことや</span><span class="nw">考えたいことが</span><span class="nw">あれば、</span><span class="nw">教えてください。</span></label>
-          <textarea id="f_note" name="note" rows="3" maxlength="400" placeholder="例：来年始めたいこと、仲間に聞いてみたいことなど"></textarea>
+          <span class="lbl"><span class="bd opt">任意</span><span class="nw">現在の</span><span class="nw">お仕事や</span><span class="nw">活動について、</span><span class="nw">最も近いものを</span><span class="nw">1つ</span><span class="nw">選んでください。</span></span>
+          <label class="ck"><input type="radio" name="now" value="自分の事業や活動をしています"><span>自分の事業や活動をしています</span></label>
+          <label class="ck"><input type="radio" name="now" value="仕事をしながら、自分の事業や活動もしています"><span>仕事をしながら、自分の事業や活動もしています</span></label>
+          <label class="ck"><input type="radio" name="now" value="これから事業や新しい活動を始めたいと思っています"><span>これから事業や新しい活動を始めたいと思っています</span></label>
+          <label class="ck"><input type="radio" name="now" value="今は仕事が中心で、新しい活動を始める予定はありません"><span>今は仕事が中心で、新しい活動を始める予定はありません</span></label>
+          <label class="ck"><input type="radio" name="now" value="今は家事・子育て・介護などが中心です"><span>今は家事・子育て・介護などが中心です</span></label>
+          <label class="ck"><input type="radio" name="now" value="回答しない"><span>回答しない</span></label>
+        </div>
+        <div class="fld">
+          <label for="f_note"><span class="bd opt">任意</span><span class="nw">今、</span><span class="nw">一人では</span><span class="nw">なかなか</span><span class="nw">進まないことや、</span><span class="nw">仲間に</span><span class="nw">聞いてみたいことが</span><span class="nw">あれば、</span><span class="nw">教えてください。</span></label>
+          <textarea id="f_note" name="note" rows="3" maxlength="400" placeholder="例：事業の方向性、学んだことの活かし方、仕事と暮らしの両立など"></textarea>
         </div>
         <div class="hp" aria-hidden="true"><label>website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 
@@ -328,6 +338,7 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
         <button type="submit" class="btn" data-cta="apply"><span class="nw">忘年会に申し込む（無料）</span></button>
         <div class="prep" id="formPrep">（準備中）</div>
         <p class="aft">Zoomの参加リンクは、お申込み直後の受付メールでお送りします。</p>
+        <p class="aft use">いただいた回答は、当日の準備を考える参考にさせていただきます。</p>
         <p class="pp"><a href="https://iob.bio/policy.html" target="_blank" rel="noopener">プライバシーポリシー</a></p>
       </form>
       <div class="thanks" id="thanks">
@@ -425,7 +436,8 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
     LAST_CTA = btn.getAttribute("data-cta") || LAST_CTA;
     var tie = [].slice.call(form.querySelectorAll('input[name=tie]:checked')).map(function(c){ return c.value; });
     var interest = [].slice.call(form.querySelectorAll('input[name=interest]:checked')).map(function(c){ return c.value; });
-    var data = { action: "wn_apply", name: name, email: email, tie: tie, interest: interest, note: (form.querySelector("textarea[name=note]").value || "").trim().slice(0, 400), src: SRC, entry: ENTRY_CTA || "none", cta: LAST_CTA, fv: FVN, website: "" };
+    var nowEl = form.querySelector("input[name=now]:checked");
+    var data = { action: "wn_apply", name: name, email: email, tie: tie, interest: interest, now: nowEl ? nowEl.value : "", note: (form.querySelector("textarea[name=note]").value || "").trim().slice(0, 400), src: SRC, entry: ENTRY_CTA || "none", cta: LAST_CTA, fv: FVN, website: "" };
     var timer = new Promise(function(res){ setTimeout(function(){ res("timeout"); }, 3000); });
     var send = post(data).then(function(){ return "ok"; });
     Promise.race([send, timer]).then(showThanks).catch(function(){ btn.disabled = false; showErr("送信できませんでした。時間をおいて、もう一度お試しください。"); });
