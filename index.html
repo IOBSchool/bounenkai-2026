@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+  ■ IOB 冬の忘年会（2026-12-20）申込LP ＝ 本番 https://iobschool.github.io/bounenkai-2026/ （2026-12-03公開）
+  ■ 2026-12-03 作り直し版。文章の正本：SecondBrain/05_プロジェクト/IOB/2026-12-03_忘年会LP_作り直し_本文_横山GPT_第4稿.md
+  ■ 案内した方向けのページなので noindex のまま。
+  ■ ?preview=1&thanks=1 でお礼画面の確認（何も送信しない）。
+  ■ 計測：view / cta（hero・apply・sticky）/ form_start / scroll25〜90。?src=○○で流入元。自分の確認は ?src=me。
+  ■ 受付＝Apps Script「ドリル申込受付_2026」の wn_apply / wn_track（コードの正本＝automation/gas_drill_apply.gs）。ZoomのURLはスクリプトプロパティ。
+-->
+<meta name="robots" content="noindex,nofollow">
+<title>IOB オンライン忘年会 2026｜12月20日（日）</title>
+<meta name="description" content="しばらく勉強から離れていた方も、久しぶりにみんなで笑って過ごしましょう！2026年12月20日（日）日本時間19:00〜22:00・オンライン（Zoom）・参加無料。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IOB">
+<meta property="og:title" content="IOB オンライン忘年会 2026｜12月20日（日）">
+<meta property="og:description" content="しばらく勉強から離れていた方も、久しぶりにみんなで笑って過ごしましょう！2026年12月20日（日）日本時間19:00〜22:00・オンライン（Zoom）・参加無料。">
+<meta property="og:image" content="https://iobschool.github.io/bounenkai-2026/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://iobschool.github.io/bounenkai-2026/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IOB オンライン忘年会 2026｜12月20日（日）">
+<meta name="twitter:description" content="しばらく勉強から離れていた方も、久しぶりにみんなで笑って過ごしましょう！2026年12月20日（日）日本時間19:00〜22:00・オンライン（Zoom）・参加無料。">
+<meta name="twitter:image" content="https://iobschool.github.io/bounenkai-2026/images/og.jpg">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@500;700;900&family=Zen+Maru+Gothic:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1b2034;--lamp:#ffb066;--orange:#f26b3b;--blue:#0085c9;--brown:#553727;--ink:#3d2a1e;--ink-soft:#6b5444;--cream:#f9f4ea;--warm:#fff3e4;--line:#e6d9c4;--yellow:#FFE066}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:light}
+body{font-family:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans",sans-serif;font-size:16px;line-height:1.85;letter-spacing:.03em;color:var(--ink);background:var(--cream);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",serif}
+.nw{white-space:nowrap}
+.ln{display:block}
+.maru{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif}
+.s{position:relative;padding:52px 0}
+.s.cream{background:var(--cream)}
+.s.white{background:#fff}
+.s.night{background:var(--night);color:#f6efe6}
+.in{width:calc(100% - 40px);max-width:600px;margin:0 auto}
+.s h2{font-size:min(23px,6.2vw);line-height:1.55;letter-spacing:.05em;text-align:center;color:var(--brown)}
+.s.night h2{color:#fff}
+.btn{display:flex;align-items:center;justify-content:center;gap:.4em;width:100%;max-width:420px;margin:0 auto;min-height:60px;padding:14px 12px 14px 16px;border:0;border-radius:999px;background:var(--orange);color:#fff;text-decoration:none;font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;font-weight:900;font-size:min(18px,4.9vw);line-height:1.3;text-align:center;box-shadow:0 10px 26px rgba(242,107,59,.45);cursor:pointer;-webkit-appearance:none;appearance:none}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.btn::after{content:"";width:9px;height:9px;border-top:3px solid #fff;border-right:3px solid #fff;transform:rotate(45deg);margin-left:.2em;flex:none}
+.preview [data-pending="1"]{position:relative;outline:1.5px dashed rgba(255,224,102,.95);outline-offset:6px}
+.preview [data-pending="1"]::after{content:"確認待ち";position:absolute;top:-17px;right:6px;z-index:30;background:var(--yellow);color:#3d2a1e;font:700 11px/1 "Noto Sans JP",sans-serif;padding:5px 9px;border-radius:99px;pointer-events:none}
+
+/* 冒頭：冬の夜と雪 */
+.fv{position:relative;overflow:hidden;color:#fff;padding:30px 0 44px;text-align:center;background:radial-gradient(62% 30% at 88% 0%,rgba(255,176,102,.42),transparent 70%),radial-gradient(70% 30% at 4% 34%,rgba(255,176,102,.18),transparent 72%),linear-gradient(180deg,#1b2034 0%,#232845 55%,#2d2a46 100%)}
+.fv::before,.fv::after{content:"";position:absolute;left:0;right:0;top:-420px;bottom:0;pointer-events:none}
+.fv::before{opacity:.6;background-image:radial-gradient(circle,rgba(255,255,255,.7) 0 1.6px,transparent 2.2px);background-size:97px 140px;animation:snow1 14s linear infinite}
+.fv::after{opacity:.4;background-image:radial-gradient(circle,rgba(255,255,255,.7) 0 1.1px,transparent 1.7px);background-size:61px 105px;animation:snow2 21s linear infinite}
+@keyframes snow1{from{transform:translateY(0)}to{transform:translateY(420px)}}
+@keyframes snow2{from{transform:translate(0,0)}to{transform:translate(-61px,420px)}}
+@media (prefers-reduced-motion:reduce){.fv::before,.fv::after{animation:none}}
+.fv .in{position:relative;z-index:1}
+.badge{display:inline-block;padding:5px 18px;border-radius:99px;background:var(--orange);font-weight:900;font-size:14px;letter-spacing:.1em;box-shadow:0 6px 18px rgba(242,107,59,.4)}
+.ev{margin-top:14px;font-weight:900;font-size:min(20px,5.4vw);letter-spacing:.06em;color:var(--lamp)}
+.fv h1{margin-top:12px;font-size:min(28px,7.5vw);line-height:1.55;letter-spacing:.06em;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.fv h1 .ln{white-space:nowrap}
+.hl-d{background:var(--yellow);color:#3d2a1e;padding:.02em .25em;border-radius:4px}
+.fv .invite{margin:16px auto 0;max-width:22em;font-size:15.5px;font-weight:500;color:#f6ecdf;text-wrap:balance}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:22px auto 0;max-width:440px}
+.info div{padding:10px 8px 11px;border-radius:14px;background:#fff;color:var(--ink);line-height:1.5}
+.info .full{grid-column:1 / -1}
+.info small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--orange)}
+.info b{display:block;margin-top:2px;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:min(21px,5.6vw);letter-spacing:.03em;white-space:nowrap}
+.info span{display:block;font-size:12.5px;color:var(--ink-soft)}
+.info .tz{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.info .tz b{font-size:min(18px,4.7vw)}
+.info .tz b i{font-style:normal;font-family:"Noto Sans JP",sans-serif;font-size:12px;margin-right:.4em;color:var(--ink-soft)}
+.info .who-t .nw{display:inline;white-space:nowrap;font-size:inherit;color:inherit}
+.info .who-t{list-style:none;margin-top:3px;font-size:13px;color:var(--ink);line-height:1.65;text-align:left;padding:0 6px}
+.info .who-t li{position:relative;padding-left:14px;text-wrap:pretty}
+.info .who-t li + li{margin-top:3px}
+.info .who-t li::before{content:"";position:absolute;left:1px;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--orange)}
+.fv .btn{margin-top:20px}
+.polas{display:flex;justify-content:center;gap:10px;margin:30px auto 0;max-width:430px;padding:0 2px}
+.pola{flex:1;margin:0;background:#fff;padding:5px;border-radius:4px;box-shadow:0 12px 26px rgba(0,0,0,.45);transform:rotate(-3.5deg)}
+.pola:nth-child(2){transform:rotate(2.5deg) translateY(12px)}
+.pola:nth-child(3){transform:rotate(-1.5deg)}
+.pola img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.pola:nth-child(1) img{object-position:60% 50%}
+.pola:nth-child(2) img{object-position:35% 55%}
+.pola:nth-child(3) img{object-position:48% 60%}
+.polacap{margin-top:28px;font-size:13px;line-height:1.8;color:#d9cdbd}
+
+/* こんな方に／過ごし方 */
+.people{list-style:none;margin-top:22px;counter-reset:p}
+.people li{display:flex;gap:14px;align-items:center;padding:15px 16px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 18px rgba(85,55,39,.08);font-weight:700;line-height:1.7}
+.people li span{text-wrap:balance}
+.people li + li{margin-top:10px}
+.people li::before{counter-increment:p;content:counter(p);flex:none;width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-size:16px;line-height:32px;text-align:center}
+.ease{margin-top:28px;padding:20px 18px 16px;border-radius:18px;background:var(--warm);border:1px solid #f1d2b0}
+.ease h3{font-size:min(19px,5.2vw);text-align:center;color:var(--brown);line-height:1.5}
+.ease ul{list-style:none;margin-top:10px}
+.ease li{position:relative;padding:9px 0 9px 30px;font-size:15px;line-height:1.7;border-top:1px dotted #e3bf98}
+.ease li:first-child{border-top:0}
+.ease li::before{content:"";position:absolute;left:1px;top:13px;width:18px;height:18px;border-radius:50%;background:var(--orange)}
+.ease li::after{content:"";position:absolute;left:7px;top:17px;width:4.5px;height:8.5px;border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(40deg)}
+.ease p{margin-top:8px;font-size:14px;font-weight:700;text-align:center;color:var(--ink-soft)}
+.tl + .ease{margin-top:28px}
+
+/* なつこさんの言葉 */
+.msg{padding-top:96px}
+.msg .box{position:relative;padding:76px 20px 24px;border-radius:20px;background:var(--warm);border:1px solid #f1d2b0;text-align:center;box-shadow:0 14px 34px rgba(85,55,39,.12)}
+.msg .face{position:absolute;left:50%;top:-56px;width:116px;height:116px;margin-left:-58px;border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:0 0 0 3px var(--orange),0 8px 20px rgba(85,55,39,.25);background:#eee}
+.msg .face img{width:100%;height:100%;object-fit:cover;object-position:46% 24%}
+.msg .qt{font-family:"Zen Old Mincho",serif;font-weight:900;font-size:min(20px,5.4vw);line-height:1.8;letter-spacing:.04em;color:var(--brown)}
+.msg .qt .ln{white-space:nowrap}
+.hl{background:linear-gradient(transparent 58%,var(--yellow) 58%)}
+.msg .rest{margin-top:18px;text-align:left}
+.msg .rest p + p{margin-top:.8em}
+.msg .sign{margin-top:14px;text-align:right;font-family:"Zen Old Mincho",serif;font-weight:900;font-size:19px;letter-spacing:.08em;color:var(--brown)}
+
+/* 写真 */
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.mosaic figure{margin:0;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .w{grid-column:1 / -1;aspect-ratio:3/2}
+.mosaic .m{aspect-ratio:4/3}
+.mosaic .nag img{object-position:50% 78%}
+.mosaic .hayw{aspect-ratio:4/3}
+.mosaic .hayw img{object-position:50% 44%}
+.cap{margin-top:10px;font-size:13px;line-height:1.8;color:#d9cdbd;text-align:center}
+
+/* 当日の流れ */
+.tl{margin-top:24px}
+.step{position:relative;padding:20px 16px 18px;border-radius:18px;background:#fff;border:2px solid var(--orange);box-shadow:0 8px 22px rgba(85,55,39,.1)}
+.step + .step{margin-top:16px;border-color:var(--blue);background:#eef6fb}
+.step .tg{display:inline-block;padding:2px 16px;border-radius:99px;background:var(--orange);color:#fff;font-weight:900;font-size:14px;letter-spacing:.14em}
+.step + .step .tg{background:var(--blue)}
+.step h3{margin-top:8px;font-size:min(19px,5.1vw);line-height:1.6;letter-spacing:.03em;color:var(--brown)}
+.step p{margin-top:10px;font-size:15.5px}
+.two{list-style:none;margin-top:12px}
+.two li{padding:12px 14px;border-radius:12px;background:var(--cream);font-size:15.5px;line-height:1.75}
+.two b{display:block;font-weight:700}
+.two .sub{display:block;margin-top:6px;font-size:14px;color:var(--ink-soft)}
+.two li + li{margin-top:8px}
+
+/* 申込 */
+.f{padding-bottom:120px}
+.f .lead{margin-top:10px;text-align:center}
+.fm{margin-top:24px;padding:22px 16px 22px;border-radius:24px;background:#fff;color:var(--ink);border:3px solid var(--orange);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.fm h3{text-align:center;font-size:min(19px,5.2vw);line-height:1.6;color:var(--brown)}
+.fm .intro{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--cream);font-size:13.5px;line-height:1.85;text-align:center}
+.fld{margin-top:20px}
+#applyForm > .fld:first-child{margin-top:0}
+.fld > label:not(.ck),.fld > .lbl{display:block;font-size:15px;font-weight:700;line-height:1.7}
+.fld .bd{display:inline-block;margin-right:.6em;padding:0 8px;border-radius:99px;font-size:12px;font-weight:700;line-height:1.8;vertical-align:.1em;background:var(--orange);color:#fff}
+.fld .bd.opt{background:#8a7868}
+.fld .hint{display:block;margin-top:2px;font-size:12.5px;font-weight:400;color:var(--ink-soft)}
+.fld input[type=text],.fld input[type=email]{display:block;width:100%;margin-top:8px;padding:13px 14px;border:2px solid #cdbfae;border-radius:12px;background:#fff;color:#3d2a1e;-webkit-text-fill-color:#3d2a1e;font:inherit;font-size:16px;color-scheme:light;-webkit-appearance:none;appearance:none}
+.fld input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,107,59,.22)}
+.ck{display:flex;align-items:flex-start;gap:10px;margin-top:6px;padding:9px 12px;border:1.5px solid #cdbfae;border-radius:10px;background:#fff;font-size:14px;line-height:1.6;cursor:pointer}
+.ck input{flex:none;width:20px;height:20px;margin-top:1px;accent-color:var(--orange);color-scheme:light}
+.ck:has(input:checked){border-color:var(--orange);background:var(--warm)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fm .btn{margin-top:24px;max-width:none}
+.fm .btn[disabled]{opacity:.6}
+.fm .aft{margin-top:12px;text-align:center;font-size:14px;color:var(--brown);font-weight:500}
+.fm .pp{margin-top:8px;text-align:center;font-size:12px}
+.fm .pp a{color:var(--brown);text-decoration:underline}
+.fm .err{display:none;margin-top:16px;padding:10px 14px;border-radius:10px;background:#fdecea;color:#a12a1b;font-size:14px}
+.fm .prep{display:none;margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--cream);text-align:center;font-weight:700}
+.thanks{display:none;text-align:center;padding:12px 4px 6px}
+.thanks .ok{width:68px;height:68px;margin:0 auto 18px;border-radius:50%;background:var(--orange);position:relative}
+.thanks .ok::after{content:"";position:absolute;left:25px;top:15px;width:16px;height:30px;border-right:5px solid #fff;border-bottom:5px solid #fff;transform:rotate(40deg)}
+.thanks p + p{margin-top:.8em}
+#stickyCta{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(27,32,52,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#stickyCta .btn{min-height:54px;max-width:440px;font-size:min(17px,4.6vw);box-shadow:none}
+@media (min-width:720px){body{font-size:17px}.s{padding:80px 0}.in{max-width:640px}.s h2{font-size:28px}.fv h1{font-size:38px}.msg{padding-top:130px}.msg .qt{font-size:25px}.polas{max-width:520px}}
+</style>
+</head>
+<body>
+<main>
+
+<header class="fv" id="top">
+  <div class="in">
+    <p class="badge maru">年末のお楽しみ</p>
+    <p class="ev maru"><span class="nw">IOB オンライン忘年会 2026</span></p>
+    <h1><span class="ln">温かい飲みものを</span><span class="ln">片手に、<span class="hl-d">仲間と</span></span><span class="ln">2027年のことを</span><span class="ln">考えてみませんか？</span></h1>
+    <p class="invite">しばらく勉強から離れていた方も、久しぶりにみんなで笑って過ごしましょう！</p>
+    <div class="info">
+      <div><small>開催日</small><b>12月20日（日）</b><span>2026年</span></div>
+      <div><small>参加費</small><b>無料</b><span>Zoom開催・予約制</span></div>
+      <div class="full"><small>開催時間</small><div class="tz" style="padding:0;background:none"><b><i>日本</i>19:00〜22:00</b><b><i>ドイツ</i>11:00〜14:00</b></div></div>
+      <div class="full"><small>参加対象</small><ul class="who-t"><li>IOBのコース受講経験者・受講中の方</li><li>IOBのセミナーや<span class="nw">私の講演会</span>に参加された方</li><li>12月6日・16日のZoomセミナーに参加予定の方・参加された方</li></ul></div>
+    </div>
+    <a class="btn" href="#apply" data-cta="hero"><span class="nw">忘年会に申し込む（無料）</span></a>
+    <div class="polas">
+      <figure class="pola"><img src="images/tour-toast.jpg" width="1100" height="825" alt="青空の下の長いテーブルで、グラスを掲げて笑う仲間たち"></figure>
+      <figure class="pola"><img src="images/tour-hall.jpg" width="1100" height="825" alt="木の廊下で肩を寄せて笑顔を見せる仲間たち"></figure>
+      <figure class="pola"><img src="images/tour-lounge.jpg" width="1100" height="825" alt="灯りのともるソファで並んで笑う仲間たち"></figure>
+    </div>
+    <p class="polacap">これまでのIOBの集まりをご紹介します。<br><span class="nw">2026年ドイツビオホテルプログラムに</span><span class="nw">参加したスクール生たち</span></p>
+  </div>
+</header>
+
+<section class="s cream">
+  <div class="in">
+    <h2><span class="ln">こんな方に</span><span class="ln">来ていただきたいです</span></h2>
+    <ul class="people">
+      <li><span>仕事に精一杯で、勉強も仲間とのつながりも途中になっている方</span></li>
+      <li><span>久しぶりにみんなの顔を見たいけれど、今は特に話したいことがない方</span></li>
+      <li><span>講演会やセミナーをきっかけに、もっといろんな仲間と知り合いたい方</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="s white">
+  <div class="in">
+    <h2><span class="ln">少し振り返って、</span><span class="ln">あとは楽しくおしゃべり！</span></h2>
+    <div class="tl">
+      <div class="step">
+        <span class="tg maru">前半</span>
+        <h3>来年は、どんな毎日を過ごしましょう？</h3>
+        <p>2027年のことを考える前に、これまでの自分を少し振り返ってみます。</p>
+        <ul class="two">
+          <li><b>① 過去の嫌だった出来事を繰り返さないために、これから何を手放すか。</b><span class="sub">過去の出来事は誰かに話す必要はありません。</span></li>
+          <li><b>② 今年の積み重ねは、自分が行きたいところにつながっているか。</b><span class="sub">つながっていなければ、それが一つの気づきになります。つながっていたら、「できていたじゃん」と自分を認められます。</span></li>
+        </ul>
+      </div>
+      <div class="step">
+        <span class="tg maru">後半</span>
+        <h3>お楽しみの交流会！</h3>
+        <p>最近あったことや、来年やってみたいことなど、みんなでおしゃべりしましょう。</p>
+        <p>話が弾んで、みんなで笑える時間になったら嬉しいです！</p>
+      </div>
+    </div>
+    <div class="ease">
+      <h3><span class="nw">ちょっと顔を出すだけでも</span><span class="nw">歓迎です！</span></h3>
+      <p>前半も後半も、こんな過ごし方ができます。</p>
+      <ul>
+        <li>聞くだけでの参加も歓迎です。こちらから話を振ることはありません。</li>
+        <li>カメラはオフでも構いません。</li>
+        <li>途中からの参加・途中での退出もできます。</li>
+        <li>自分から話す方も、話したくないことはパスできます。</li>
+        <li>食べながら、飲みながら楽しめます。</li>
+        <li>当日の録画は行いません。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="s cream msg">
+  <div class="in">
+    <div class="box">
+      <div class="face"><img src="images/natsuko.jpg" width="512" height="640" alt="レムケなつこ"></div>
+      <p class="qt"><span class="ln">ダメな自分も、</span><span class="ln">めちゃくちゃ素敵な自分も笑、</span><span class="ln">ぜんぶ報告しあって、</span><span class="ln"><span class="hl">ぜんぶ受け入れ合える。</span></span></p>
+      <div class="rest">
+        <p>話す人も、聞く人も、みんな大切な仲間です。</p>
+        <p>去年、私はすごく辛いことがあって、すべてを終わりにしようと思った時期がありました。</p>
+        <p>そのときに私を救ってくれたのは、やっぱり仲間が書いてくれた言葉でした。</p>
+        <p>12月20日は、みんなと一緒に笑って過ごせたら嬉しいです。</p>
+      </div>
+      <p class="sign">レムケなつこ</p>
+    </div>
+  </div>
+</section>
+
+<section class="s night">
+  <div class="in">
+    <h2>IOBの仲間たちと</h2>
+    <div class="mosaic">
+      <figure class="w nag"><img src="images/nagano.jpg" width="1000" height="666" alt="森の木の家の前に集まった仲間たち" loading="lazy"></figure>
+      <figure class="m"><img src="images/wheat.jpg" width="1000" height="750" alt="青空の下、麦畑で腕を組んで並ぶ仲間たち" loading="lazy"></figure>
+      <figure class="m"><img src="images/balcony.jpg" width="1000" height="750" alt="花に囲まれたバルコニーで笑顔を見せる仲間たち" loading="lazy"></figure>
+      <figure class="w hayw"><img src="images/hay.jpg" width="750" height="1000" alt="青空の下、干し草の上で手を振る仲間たち" loading="lazy"></figure>
+      <figure class="w"><img src="images/kyoudou-meet.jpg" width="1100" height="707" alt="オンラインの集まりで、画面越しに笑顔を見せる仲間たち" loading="lazy"></figure>
+    </div>
+    <p class="cap"><span class="nw">2026年専門家コース</span><span class="nw">「共同学習会」チーム</span></p>
+  </div>
+</section>
+
+<section class="s night f" id="apply">
+  <div class="in">
+    <h2>忘年会のお申し込み</h2>
+    <div class="fm">
+      <form id="applyForm" novalidate>
+        <div class="fld">
+          <label for="f_name"><span class="bd">必須</span>お名前を教えてください。</label>
+          <input type="text" id="f_name" name="name" autocomplete="name" required maxlength="80">
+        </div>
+        <div class="fld">
+          <label for="f_email"><span class="bd">必須</span>メールアドレスを教えてください。</label>
+          <input type="email" id="f_email" name="email" autocomplete="email" inputmode="email" required maxlength="120">
+        </div>
+        <div class="fld">
+          <span class="lbl"><span class="bd opt">任意</span><span class="nw">IOBとの</span><span class="nw">つながりを</span><span class="nw">教えてください。</span><span class="hint">複数選択可</span></span>
+          <label class="ck"><input type="checkbox" name="tie" value="オーガニック専門家コース"><span>オーガニック専門家コース</span></label>
+          <label class="ck"><input type="checkbox" name="tie" value="オーガニックコスメ専門家コース"><span>オーガニックコスメ専門家コース</span></label>
+          <label class="ck"><input type="checkbox" name="tie" value="オーガニックライフスタイルコース"><span>オーガニックライフスタイルコース</span></label>
+          <label class="ck"><input type="checkbox" name="tie" value="オーガニック教養コース"><span>オーガニック教養コース</span></label>
+          <label class="ck"><input type="checkbox" name="tie" value="地域講座講師コース"><span>地域講座講師コース</span></label>
+          <label class="ck"><input type="checkbox" name="tie" value="過去のセミナーに参加"><span>過去のセミナーに参加</span></label>
+          <label class="ck"><input type="checkbox" name="tie" value="過去のレムケなつこ講演会に参加"><span>過去のレムケなつこ講演会に参加</span></label>
+        </div>
+        <div class="fld">
+          <span class="lbl"><span class="bd opt">任意</span><span class="nw">今回は、</span><span class="nw">どんな時間を</span><span class="nw">過ごしたいですか？</span><span class="hint"><span class="nw">複数選択可。</span><span class="nw">回答せずに</span><span class="nw">お申し込みいただけます。</span></span></span>
+          <label class="ck"><input type="checkbox" name="interest" value="みんなで笑っておしゃべりしたい"><span>みんなで笑っておしゃべりしたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="久しぶりに仲間の顔を見たい"><span>久しぶりに仲間の顔を見たい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="まずは少し顔を出したい"><span>まずは少し顔を出したい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="仲間の近況や考え方を聞きたい"><span>仲間の近況や考え方を聞きたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="新しい仲間と知り合いたい"><span>新しい仲間と知り合いたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="これから何を手放すか考えたい"><span>これから何を手放すか考えたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="今年の積み重ねを振り返りたい"><span>今年の積み重ねを振り返りたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="2027年の暮らしについて考えたい"><span>2027年の暮らしについて考えたい</span></label>
+        </div>
+        <div class="hp" aria-hidden="true"><label>website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="err" id="formErr" role="alert"></div>
+        <button type="submit" class="btn" data-cta="apply"><span class="nw">忘年会に申し込む（無料）</span></button>
+        <div class="prep" id="formPrep">（準備中）</div>
+        <p class="aft">Zoomの参加リンクは、お申込み直後の受付メールでお送りします。</p>
+        <p class="pp"><a href="https://iob.bio/policy.html" target="_blank" rel="noopener">プライバシーポリシー</a></p>
+      </form>
+      <div class="thanks" id="thanks">
+        <div class="ok" aria-hidden="true"></div>
+        <p>お申し込みありがとうございます！</p>
+        <p>12月20日（日）19:00（日本時間）から、みんなで一緒に過ごせることを楽しみにしています！</p>
+        <p>Zoomの参加リンクを記載した受付メールをお送りしました。</p>
+        <p>メールが届かない場合は、迷惑メールフォルダをご確認いただき、見当たらない場合は natsuko@iob.bio までご連絡ください。</p>
+        <p>当日の最後には、2027年1月17日（日）に開催予定の新年会（無料）についてもご案内します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="stickyCta"><a class="btn" href="#apply" data-cta="sticky"><span class="nw">忘年会に申し込む（無料）</span></a></div>
+
+<script>
+(function(){
+  /* ▼ 受付GAS（本番） */
+  var GAS_URL = "https://script.google.com/macros/s/AKfycbx_zH661VTJPssyVZNmvvt2iCzvHmuYeLeee2ARXN9ZlxQ6LMxsSJltYoltGyLD8_eAZQ/exec";
+  function isReal(u){ return typeof u === "string" && u.indexOf("http") === 0; }
+
+  var qs = new URLSearchParams(location.search);
+  if (qs.get("preview") === "1") document.body.classList.add("preview");
+
+  var FVN = "r5";   /* 作り直し版 */
+
+  /* ▼ 流入元（?src=）。自分の確認は ?src=me（集計から外す） */
+  var SRC = (function(){
+    var s = (qs.get("src") || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 20);
+    try { if (s) sessionStorage.setItem("wn_src", s); else s = sessionStorage.getItem("wn_src") || ""; } catch (e) {}
+    return s || "direct";
+  })();
+
+  /* ▼ インサイト計測（個人が分かる情報は送らない。訪問者IDはランダム文字） */
+  var VID = (function(){ try { var v = localStorage.getItem("wn_vid"); if (!v) { v = Math.random().toString(36).slice(2, 10); localStorage.setItem("wn_vid", v); } return v; } catch (e) { return ""; } })();
+  var LAST_CTA = (function(){ try { return sessionStorage.getItem("wn_cta") || ""; } catch (e) { return ""; } })();
+  var ENTRY_CTA = (function(){ try { return sessionStorage.getItem("wn_entry") || ""; } catch (e) { return ""; } })();
+  function post(d){ return fetch(GAS_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "application/x-www-form-urlencoded;charset=utf-8" }, body: new URLSearchParams({ payload: JSON.stringify(d) }) }); }
+  function track(ev){
+    try {
+      if (!isReal(GAS_URL)) return;
+      var ref = ""; try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+      post({ action: "wn_track", ev: ev, src: SRC, vid: VID, cta: LAST_CTA, entry: ENTRY_CTA, dev: (window.innerWidth < 768 ? "sp" : "pc"), ref: ref, fv: FVN });
+    } catch (e) {}
+  }
+  track("view");
+  [].slice.call(document.querySelectorAll("[data-cta]")).forEach(function(a){
+    a.addEventListener("click", function(){
+      LAST_CTA = a.getAttribute("data-cta");
+      if (a.getAttribute("href") === "#apply") { ENTRY_CTA = LAST_CTA; try { sessionStorage.setItem("wn_entry", ENTRY_CTA); } catch (e) {} }
+      try { sessionStorage.setItem("wn_cta", LAST_CTA); } catch (e) {}
+      track("cta");
+    });
+  });
+  var form = document.getElementById("applyForm");
+  var formStarted = false;
+  form.addEventListener("focusin", function(){ if (!formStarted) { formStarted = true; track("form_start"); } });
+  var sc = { 25: false, 50: false, 75: false, 90: false };
+  window.addEventListener("scroll", function(){
+    var r = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight;
+    [25, 50, 75, 90].forEach(function(p){ if (!sc[p] && r >= p / 100) { sc[p] = true; track("scroll" + p); } });
+  }, { passive: true });
+
+  /* ▼ 追従ボタン（スマホのみ。申込欄が見えているあいだは隠す） */
+  (function(){
+    var bar = document.getElementById("stickyCta"), sec = document.getElementById("apply");
+    function update(){
+      var past = window.scrollY > window.innerHeight * 0.9;
+      var r = sec.getBoundingClientRect();
+      var inForm = r.top < window.innerHeight * 0.8 && r.bottom > 0;
+      bar.style.display = (past && !inForm && window.innerWidth < 768) ? "block" : "none";
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  })();
+
+  /* ▼ 申込 */
+  var errBox = document.getElementById("formErr"), prep = document.getElementById("formPrep"), thanks = document.getElementById("thanks");
+  function showErr(m){ errBox.textContent = m; errBox.style.display = "block"; }
+  function showThanks(){ form.style.display = "none"; thanks.style.display = "block"; thanks.scrollIntoView({ block: "center" }); }
+  if (qs.get("preview") === "1" && qs.get("thanks") === "1") { form.style.display = "none"; thanks.style.display = "block"; }
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    errBox.style.display = "none"; prep.style.display = "none";
+    var name = form.name.value.trim(), email = form.email.value.trim();
+    if (form.website.value) return;
+    if (!name) { showErr("お名前を入力してください。"); form.name.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showErr("メールアドレスを正しく入力してください。"); form.email.focus(); return; }
+    /* GAS_URL が空のあいだは送信しない */
+    if (!isReal(GAS_URL)) { prep.style.display = "block"; return; }
+    var btn = form.querySelector('button[type=submit]'); btn.disabled = true;
+    LAST_CTA = btn.getAttribute("data-cta") || LAST_CTA;
+    var tie = [].slice.call(form.querySelectorAll('input[name=tie]:checked')).map(function(c){ return c.value; });
+    var interest = [].slice.call(form.querySelectorAll('input[name=interest]:checked')).map(function(c){ return c.value; });
+    var data = { action: "wn_apply", name: name, email: email, tie: tie, interest: interest, note: "", src: SRC, entry: ENTRY_CTA || "none", cta: LAST_CTA, fv: FVN, website: "" };
+    var timer = new Promise(function(res){ setTimeout(function(){ res("timeout"); }, 3000); });
+    var send = post(data).then(function(){ return "ok"; });
+    Promise.race([send, timer]).then(showThanks).catch(function(){ btn.disabled = false; showErr("送信できませんでした。時間をおいて、もう一度お試しください。"); });
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/budoux@0.7.0/bundle/budoux-ja.min.js"></script>
+<script>
+(function(){
+  /* BudouX：語の途中で折れないようにする */
+  var sel = ".fv .invite, .info .who-t li, .people li span, .ease li, .msg .rest p, .two b, .two .sub, .ease p, .step p, .step h3, .fm .aft, .ck span, .thanks p";
+  document.querySelectorAll(sel).forEach(function(el){
+    if (el.closest("budoux-ja") || el.querySelector(".ln, img, input")) return;
+    var w = document.createElement("budoux-ja");
+    while (el.firstChild) w.appendChild(el.firstChild);
+    el.appendChild(w);
+  });
+})();
+</script>
+</body>
+</html>
