@@ -159,8 +159,9 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
 .fld .bd{display:inline-block;margin-right:.6em;padding:0 8px;border-radius:99px;font-size:12px;font-weight:700;line-height:1.8;vertical-align:.1em;background:var(--orange);color:#fff}
 .fld .bd.opt{background:#8a7868}
 .fld .hint{display:block;margin-top:2px;font-size:12.5px;font-weight:400;color:var(--ink-soft)}
-.fld input[type=text],.fld input[type=email]{display:block;width:100%;margin-top:8px;padding:13px 14px;border:2px solid #cdbfae;border-radius:12px;background:#fff;color:#3d2a1e;-webkit-text-fill-color:#3d2a1e;font:inherit;font-size:16px;color-scheme:light;-webkit-appearance:none;appearance:none}
-.fld input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,107,59,.22)}
+.fld input[type=text],.fld input[type=email],.fld textarea{display:block;width:100%;margin-top:8px;padding:13px 14px;border:2px solid #cdbfae;border-radius:12px;background:#fff;color:#3d2a1e;-webkit-text-fill-color:#3d2a1e;font:inherit;font-size:16px;color-scheme:light;-webkit-appearance:none;appearance:none}
+.fld textarea{resize:vertical;min-height:6.5em;line-height:1.7}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,107,59,.22)}
 .ck{display:flex;align-items:flex-start;gap:10px;margin-top:6px;padding:9px 12px;border:1.5px solid #cdbfae;border-radius:10px;background:#fff;font-size:14px;line-height:1.6;cursor:pointer}
 .ck input{flex:none;width:20px;height:20px;margin-top:1px;accent-color:var(--orange);color-scheme:light}
 .ck:has(input:checked){border-color:var(--orange);background:var(--warm)}
@@ -194,7 +195,7 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
       <div><small>開催日</small><b>12月20日（日）</b><span>2026年</span></div>
       <div><small>参加費</small><b>無料</b><span>Zoom開催・予約制</span></div>
       <div class="full"><small>開催時間</small><div class="tz" style="padding:0;background:none"><b><i>日本</i>19:00〜22:00</b><b><i>ドイツ</i>11:00〜14:00</b></div></div>
-      <div class="full"><small>参加対象</small><ul class="who-t"><li>IOBのコース受講経験者・受講中の方</li><li>IOBのセミナーや<span class="nw">私の講演会</span>に参加された方</li><li>12月6日・16日のZoomセミナーに参加予定の方・参加された方</li></ul></div>
+      <div class="full"><small>参加対象</small><ul class="who-t"><li>IOBのコース受講経験者・受講中の方</li><li>IOBのセミナーや<span class="nw">私の講演会</span>に参加された方</li></ul></div>
     </div>
     <a class="btn" href="#apply" data-cta="hero"><span class="nw">忘年会に申し込む（無料）</span></a>
     <div class="polas">
@@ -260,7 +261,7 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
       <div class="rest">
         <p>話す人も、聞く人も、みんな大切な仲間です。</p>
         <p>去年、私はすごく辛いことがあって、すべてを終わりにしようと思った時期がありました。</p>
-        <p>そのときに私を救ってくれたのは、やっぱり仲間が書いてくれた言葉でした。</p>
+        <p>そのときに私を救ってくれたのは、やっぱり仲間との絆、対話、一緒にただそこにいるという時間そのものでした。</p>
         <p>12月20日は、みんなと一緒に笑って過ごせたら嬉しいです。</p>
       </div>
       <p class="sign">レムケなつこ</p>
@@ -300,7 +301,6 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
           <label class="ck"><input type="checkbox" name="tie" value="オーガニック専門家コース"><span>オーガニック専門家コース</span></label>
           <label class="ck"><input type="checkbox" name="tie" value="オーガニックコスメ専門家コース"><span>オーガニックコスメ専門家コース</span></label>
           <label class="ck"><input type="checkbox" name="tie" value="オーガニックライフスタイルコース"><span>オーガニックライフスタイルコース</span></label>
-          <label class="ck"><input type="checkbox" name="tie" value="オーガニック教養コース"><span>オーガニック教養コース</span></label>
           <label class="ck"><input type="checkbox" name="tie" value="地域講座講師コース"><span>地域講座講師コース</span></label>
           <label class="ck"><input type="checkbox" name="tie" value="過去のセミナーに参加"><span>過去のセミナーに参加</span></label>
           <label class="ck"><input type="checkbox" name="tie" value="過去のレムケなつこ講演会に参加"><span>過去のレムケなつこ講演会に参加</span></label>
@@ -315,6 +315,12 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
           <label class="ck"><input type="checkbox" name="interest" value="これから何を手放すか考えたい"><span>これから何を手放すか考えたい</span></label>
           <label class="ck"><input type="checkbox" name="interest" value="今年の積み重ねを振り返りたい"><span>今年の積み重ねを振り返りたい</span></label>
           <label class="ck"><input type="checkbox" name="interest" value="2027年の暮らしについて考えたい"><span>2027年の暮らしについて考えたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="2027年の自分の事業について考えたい"><span>2027年の自分の事業について考えたい</span></label>
+          <label class="ck"><input type="checkbox" name="interest" value="2027年の自分の挑戦を考えたい"><span>2027年の自分の挑戦を考えたい</span></label>
+        </div>
+        <div class="fld">
+          <label for="f_note"><span class="bd opt">任意</span><span class="nw">ほかにも、</span><span class="nw">今回の忘年会で</span><span class="nw">話したいことや</span><span class="nw">考えたいことが</span><span class="nw">あれば、</span><span class="nw">教えてください。</span></label>
+          <textarea id="f_note" name="note" rows="3" maxlength="400" placeholder="例：来年始めたいこと、仲間に聞いてみたいことなど"></textarea>
         </div>
         <div class="hp" aria-hidden="true"><label>website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 
@@ -419,7 +425,7 @@ h1,h2,h3{font-weight:900;font-family:"Zen Old Mincho","Hiragino Mincho ProN",ser
     LAST_CTA = btn.getAttribute("data-cta") || LAST_CTA;
     var tie = [].slice.call(form.querySelectorAll('input[name=tie]:checked')).map(function(c){ return c.value; });
     var interest = [].slice.call(form.querySelectorAll('input[name=interest]:checked')).map(function(c){ return c.value; });
-    var data = { action: "wn_apply", name: name, email: email, tie: tie, interest: interest, note: "", src: SRC, entry: ENTRY_CTA || "none", cta: LAST_CTA, fv: FVN, website: "" };
+    var data = { action: "wn_apply", name: name, email: email, tie: tie, interest: interest, note: (form.querySelector("textarea[name=note]").value || "").trim().slice(0, 400), src: SRC, entry: ENTRY_CTA || "none", cta: LAST_CTA, fv: FVN, website: "" };
     var timer = new Promise(function(res){ setTimeout(function(){ res("timeout"); }, 3000); });
     var send = post(data).then(function(){ return "ok"; });
     Promise.race([send, timer]).then(showThanks).catch(function(){ btn.disabled = false; showErr("送信できませんでした。時間をおいて、もう一度お試しください。"); });
